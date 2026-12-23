@@ -1,0 +1,14 @@
+{
+  "name": "webm2mp4-pro-backend",
+  "version": "1.0.0",
+  "description": "Lightweight Node.js + Native FFmpeg video converter backend for Render/Railway",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}
