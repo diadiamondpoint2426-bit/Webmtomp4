@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: webm2mp4-pro-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: MAX_FILE_MB
+        value: "150"
