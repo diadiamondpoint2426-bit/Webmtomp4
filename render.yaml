@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: webm2mp4-pro-api
+    name: webm2mp4-super-studio-api
     runtime: docker
     plan: free
     healthCheckPath: /api/health
